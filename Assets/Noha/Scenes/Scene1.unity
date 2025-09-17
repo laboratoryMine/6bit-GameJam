@@ -585,6 +585,7 @@ MonoBehaviour:
   - {fileID: 1681886107}
   baseSpawnDelay: 2.5
   difficultyMultiplyier: 0.9
+  carRadiuseCheck: 2
 --- !u!4 &1740860837
 Transform:
   m_ObjectHideFlags: 0
