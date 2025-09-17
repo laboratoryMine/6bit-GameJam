@@ -23,6 +23,13 @@ public class CarManager : MonoBehaviour
 
      AudioSource carAudio;      
     public AudioClip[] beepClip;
+
+
+  public  AudioClip[] musicClips;
+    private AudioSource musicAudio;
+
+
+
     public float slowSpeedThreshold = 1f;
     public float hornCooldown = 2f;   // delay between honks
     public float hornRayLength = 6f;  // how far ahead to check for cars
@@ -36,8 +43,23 @@ public class CarManager : MonoBehaviour
    
         rb.interpolation = RigidbodyInterpolation.Interpolate;
         rb.freezeRotation = true;
+
+        musicAudio = GetComponentInChildren<AudioSource>();
+        musicAudio.loop = true;
     }
 
+    private void Start()
+    {
+
+        if (musicClips.Length > 0)
+        {
+            musicAudio.pitch = Random.Range(0.95f, 1.05f);
+            musicAudio.volume = Random.Range(0.8f, 1f);
+
+            musicAudio.clip = musicClips[Random.Range(0, musicClips.Length)];
+            musicAudio.Play();
+        }
+    }
     public void Initialized()
     {
         targetSpeed = Random.Range(minSpeed, maxSpeed);
@@ -88,7 +110,7 @@ public class CarManager : MonoBehaviour
             {
                 if (hit.collider.CompareTag("Car"))
                 {
-                return  hit.distance <= stoppingDistance; ;
+                return  hit.distance <= stoppingDistance; 
                 }
             }
         return false;

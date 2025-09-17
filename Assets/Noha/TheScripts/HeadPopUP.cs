@@ -1,4 +1,5 @@
 using System.Collections;
+using DG.Tweening;
 using UnityEngine;
 
 public class HeadPopUP : MonoBehaviour
@@ -9,7 +10,7 @@ public class HeadPopUP : MonoBehaviour
 
     public Transform[] headPositions;
 
-    public GameObject headPrefab;
+    public GameObject[] headPrefab;
 
     private void Start()
     {
@@ -27,11 +28,21 @@ public class HeadPopUP : MonoBehaviour
 
             Transform headPos = headPositions[Random.Range(0, headPositions.Length)];
 
-            GameObject head = Instantiate(headPrefab, headPos.position, headPos.rotation, headPos);
+            if (headPos.childCount == 0)
+            {
+                GameObject randChara = headPrefab[Random.Range(0, headPrefab.Length)];
 
+                GameObject head = Instantiate(randChara, headPos.position, headPos.rotation, headPos);
+
+                Vector3 startLocalPos = new Vector3(0, -0.5f, 0);
+                head.transform.localPosition = startLocalPos;
+
+      
+                Destroy(head, Random.Range(5f, 8f));
+            }
             //Destroy head with mouse here !! 
 
-            Destroy(head, Random.Range(2f, 4f));
+          
 
             yield return new WaitForSeconds(Random.Range(popOutmin, popOutMax));
         }
