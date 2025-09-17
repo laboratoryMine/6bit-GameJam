@@ -1118,7 +1118,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   score: 0
-  maxScore: 200
   scoreText: {fileID: 988841329}
   popupPrefab: {fileID: 8521590816524296917, guid: 2f7526a69a367f34abb61c98e331c772, type: 3}
   canvas: {fileID: 349000016}
@@ -1351,7 +1350,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: ' 0 / 200'
+  m_text: ' 0 '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1676,6 +1675,60 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: fadead254b8bb1b4e9406290a47642e6, type: 3}
   m_PrefabInstance: {fileID: 441323415}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1375748563
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1375748564}
+  - component: {fileID: 1375748565}
+  m_Layer: 0
+  m_Name: FXController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1375748564
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375748563}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1375748565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375748563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0040c2e8aa0bc348a293ebf6b622c73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fireworkPrefab: {fileID: 943896079224511882, guid: 292290310ce80d74ca9811e1677f1493, type: 3}
+  spawnPoints:
+  - {fileID: 199883308}
+  - {fileID: 330361176}
+  - {fileID: 411958231}
+  - {fileID: 494753415}
+  - {fileID: 1626192434}
+  - {fileID: 748860626}
+  bursts: 8
+  interval: 0.35
 --- !u!1 &1626192433
 GameObject:
   m_ObjectHideFlags: 0
@@ -1890,3 +1943,4 @@ SceneRoots:
   - {fileID: 349000017}
   - {fileID: 248337175}
   - {fileID: 544526111}
+  - {fileID: 1375748564}

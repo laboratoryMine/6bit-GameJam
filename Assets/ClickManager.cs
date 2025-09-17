@@ -1,10 +1,9 @@
-using UnityEngine;
+﻿using UnityEngine;
 using TMPro;
 
 public class ClickManager : MonoBehaviour
 {
-    public int score = 0;                // Current score
-    public int maxScore = 200;           // Maximum score (editable in Inspector)
+    public int score = 0;
     public TextMeshProUGUI scoreText;
     public GameObject popupPrefab;
     public Canvas canvas;
@@ -31,13 +30,12 @@ public class ClickManager : MonoBehaviour
                 var target = hit.collider.GetComponentInParent<ClickableTarget>();
                 if (target != null)
                 {
-                    int newScore = score + target.scoreDelta;
-
-                    // Clamp score so it doesn't pass maxScore or go below 0
-                    score = Mathf.Clamp(newScore, 0, maxScore);
+                    
+                    score += target.scoreDelta;
 
                     UpdateScoreUI();
 
+                  
                     string text = target.scoreDelta >= 0 ? $"+{target.scoreDelta}" : target.scoreDelta.ToString();
                     Vector3 worldPos = GetPopupWorldPos(hit, target);
                     ShowPopup(text, target.popupColor, worldPos);
@@ -60,8 +58,7 @@ public class ClickManager : MonoBehaviour
     void UpdateScoreUI()
     {
         if (scoreText != null)
-            scoreText.text = $"{score} / {maxScore}";
-
+            scoreText.text = $"{score}";
     }
 
     void ShowPopup(string text, Color color, Vector3 worldPos)
