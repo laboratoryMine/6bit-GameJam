@@ -541,6 +541,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 325156614}
+  - component: {fileID: 325156615}
   m_Layer: 0
   m_Name: GameManaggerr ghada
   m_TagString: Untagged
@@ -563,6 +564,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &325156615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 325156613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b03cfe18ab5948d4cab3dae8c2fb73e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &491008065
 GameObject:
   m_ObjectHideFlags: 0
@@ -1416,7 +1429,7 @@ GameObject:
   - component: {fileID: 1153270304}
   - component: {fileID: 1153270303}
   m_Layer: 5
-  m_Name: LeaderBoardLIst
+  m_Name: LeaderBoardList
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
