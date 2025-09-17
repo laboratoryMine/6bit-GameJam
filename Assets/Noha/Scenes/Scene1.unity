@@ -421,7 +421,7 @@ GameObject:
   - component: {fileID: 1663803234}
   - component: {fileID: 1663803233}
   m_Layer: 0
-  m_Name: "\u062B\u0642 (2)"
+  m_Name: dd
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -585,6 +585,7 @@ MonoBehaviour:
   - {fileID: 1681886107}
   baseSpawnDelay: 2.5
   difficultyMultiplyier: 0.9
+  carRadiuseCheck: 2
 --- !u!4 &1740860837
 Transform:
   m_ObjectHideFlags: 0
