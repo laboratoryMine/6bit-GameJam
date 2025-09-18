@@ -1,25 +1,14 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-[Serializable]
-public class ScoreEntry
-{
-    public int score;
-    public string dateTime; // "yyyy/MM/dd HH:mm"
-}
-
-[Serializable]
-public class LeaderboardData
-{
-    public List<ScoreEntry> entries = new List<ScoreEntry>();
-}
+[Serializable] public class ScoreEntry { public int score; public string dateTime; }
+[Serializable] public class LeaderboardData { public List<ScoreEntry> entries = new(); }
 
 public static class ScoreService
 {
     const string PP_KEY = "LB_JSON";
-    const int MAX_ENTRIES = 10;
-
+    const int MAX_ENTRIES = 50;
     static LeaderboardData _cache;
 
     static LeaderboardData Load()
@@ -35,45 +24,35 @@ public static class ScoreService
         if (_cache.entries == null) _cache.entries = new List<ScoreEntry>();
         return _cache;
     }
-
-    static void Save(LeaderboardData data)
+    static void Save(LeaderboardData d)
     {
-        var json = JsonUtility.ToJson(data);
-        PlayerPrefs.SetString(PP_KEY, json);
-        PlayerPrefs.Save();
-        _cache = data;
-    }
-
-    public static IReadOnlyList<ScoreEntry> GetSorted()
-    {
-        var data = Load();
-        data.entries.Sort((a, b) => b.score.CompareTo(a.score)); 
-        return data.entries;
-    }
-
-    public static int GetHighScore()
-    {
-        var list = GetSorted();
-        return (list.Count > 0) ? list[0].score : 0;
+        PlayerPrefs.SetString(PP_KEY, JsonUtility.ToJson(d));
+        PlayerPrefs.Save(); _cache = d;
     }
 
     public static void AddScore(int score)
     {
-        var data = Load();
-        data.entries.Add(new ScoreEntry
+        var d = Load();
+        d.entries.Add(new ScoreEntry
         {
             score = score,
-            dateTime = DateTime.Now.ToString("yyyy/MM/dd HH:mm")
+            dateTime = DateTime.Now.ToString("yyyy/MM/dd HH:mm:ss")
         });
-        data.entries.Sort((a, b) => b.score.CompareTo(a.score));
-        if (data.entries.Count > MAX_ENTRIES)
-            data.entries.RemoveRange(MAX_ENTRIES, data.entries.Count - MAX_ENTRIES);
-        Save(data);
+       
     }
 
-    public static void ClearAll()
+    public static int GetHighScore()
     {
-        PlayerPrefs.DeleteKey(PP_KEY);
-        _cache = null;
+        var d = Load();
+        int best = 0;
+        for (int i = 0; i < d.entries.Count; i++) if (d.entries[i].score > best) best = d.entries[i].score;
+        return best;
+    }
+
+    public static IReadOnlyList<ScoreEntry> GetByDateAscending()
+    {
+        var d = Load();
+        d.entries.Sort((a, b) => string.Compare(a.dateTime, b.dateTime, StringComparison.Ordinal)); // قديم->حديث
+        return d.entries;
     }
 }

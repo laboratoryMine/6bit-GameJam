@@ -185,17 +185,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5066fea390d602e4ea93ffb07db961cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  finalScoreText: {fileID: 0}
-  highScoreText: {fileID: 0}
-  leaderboardListText: {fileID: 0}
-  messageText: {fileID: 0}
+  highScoreValueText: {fileID: 735715667}
+  leaderboardListText: {fileID: 2083235193}
   restartButton: {fileID: 830833301}
-  backToMenuButton: {fileID: 255242029}
-  fireworks: []
-  fireworksDelay: 0.6
+  menuButton: {fileID: 255242029}
   gameplaySceneName: GameplayScene
   menuSceneName: MainMenu
-  debugSeedIfEmpty: 0
 --- !u!4 &196399967
 Transform:
   m_ObjectHideFlags: 0
@@ -443,50 +438,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 322142990}
   m_CullTransparentMesh: 1
---- !u!1 &325156613
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 325156614}
-  - component: {fileID: 325156615}
-  m_Layer: 0
-  m_Name: GameManaggerr ghada
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &325156614
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 325156613}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.5360294, y: -0.8862686, z: -0.28835085}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &325156615
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 325156613}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b03cfe18ab5948d4cab3dae8c2fb73e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &377033151
 GameObject:
   m_ObjectHideFlags: 0
@@ -2528,4 +2479,3 @@ SceneRoots:
   - {fileID: 1109380268}
   - {fileID: 1971516072}
   - {fileID: 196399967}
-  - {fileID: 325156614}
