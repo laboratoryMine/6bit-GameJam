@@ -4241,7 +4241,7 @@ PrefabInstance:
       objectReference: {fileID: 354087207}
     - target: {fileID: 8743837349137370112, guid: f70704d9fdae55f409888cf20ca397a1, type: 3}
       propertyPath: timeRemaining
-      value: 20
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 8743837349137370112, guid: f70704d9fdae55f409888cf20ca397a1, type: 3}
       propertyPath: finalScoreText
@@ -6098,7 +6098,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 924764199506789147, guid: 551e793ebc52ce14f984f6e71ef31d84, type: 3}
       propertyPath: m_text
-      value: 000
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 924764199506789147, guid: 551e793ebc52ce14f984f6e71ef31d84, type: 3}
       propertyPath: m_fontSize
@@ -6142,7 +6142,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3496997281722571245, guid: 551e793ebc52ce14f984f6e71ef31d84, type: 3}
       propertyPath: m_text
-      value: 0:00
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3496997281722571245, guid: 551e793ebc52ce14f984f6e71ef31d84, type: 3}
       propertyPath: m_fontSize
@@ -6278,7 +6278,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8112819244873036304, guid: 551e793ebc52ce14f984f6e71ef31d84, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 345.2
+      value: 352
       objectReference: {fileID: 0}
     - target: {fileID: 8416756747534241202, guid: 551e793ebc52ce14f984f6e71ef31d84, type: 3}
       propertyPath: m_IsActive
