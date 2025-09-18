@@ -110,11 +110,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   carPrefabs:
   - {fileID: 5066173966591085455, guid: 033252d6f2543164a987b9da0e05ba52, type: 3}
-  - {fileID: 3193130580250345866, guid: 47b64b3c35cedd9498a9b54369b2e863, type: 3}
+  - {fileID: 0}
   - {fileID: 6185027339050179725, guid: 20a18d7bb88b5a44bb304b6a80d79cc3, type: 3}
   - {fileID: 236958234290872278, guid: 29c016dbb6bcf9a41873cd17eb3d40c1, type: 3}
   - {fileID: 4456820435982156733, guid: 1b92ccf4ae45a534c982f4f668eb5512, type: 3}
-  - {fileID: 9129656842378047946, guid: db160020bd4d9bd4c98e6bc7f1dc2dae, type: 3}
+  - {fileID: 0}
   greenGuy: {fileID: 2549005163268662775, guid: 8052ec6bf4e10ad4196349e92cc24f31, type: 3}
   spawnPoints:
   - {fileID: 6682108258418481668}
@@ -122,3 +122,5 @@ MonoBehaviour:
   baseSpawnDelay: 0.5
   difficultyMultiplyier: 0.95
   carRadiuseCheck: 0.68
+  greenGuyChance: 0.03
+  greenGuyChanceIncrease: 0.01
