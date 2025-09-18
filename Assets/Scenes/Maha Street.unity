@@ -6297,6 +6297,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CarSpawnerManager
       objectReference: {fileID: 0}
+    - target: {fileID: 5958853477518057948, guid: c0b461ad5f46e4040a5362ffbd60add0, type: 3}
+      propertyPath: carRadiuseCheck
+      value: 0.16
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

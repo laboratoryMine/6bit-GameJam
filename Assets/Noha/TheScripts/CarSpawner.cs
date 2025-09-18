@@ -17,6 +17,10 @@ public class CarSpawner : MonoBehaviour
 
     public float carRadiuseCheck = 2f;
 
+
+    [Range(0f, 1f)] public float greenGuyChance = 0.1f; // start chance
+    public float greenGuyChanceIncrease = 0.01f;
+
     private void Start()
     {
         currentDelay = baseSpawnDelay;
@@ -32,9 +36,19 @@ public class CarSpawner : MonoBehaviour
             Transform spawnPos = spawnPoints[Random.Range(0, spawnPoints.Length)];
 
             float roll = Random.value;
-            if(roll < 0.9f)
+            if (roll < greenGuyChance)
             {
-                Collider[] hits = Physics.OverlapSphere(spawnPos.position, carRadiuseCheck); // 1 = radius
+                // Spawn GreenGuy
+                GameObject guy = Instantiate(greenGuy, spawnPos.position, spawnPos.rotation);
+                guy.GetComponent<GreenGuy>().Initialize(1f / currentDelay);
+
+                // Increase chance a bit each time (max 50%)
+                greenGuyChance = Mathf.Min(0.5f, greenGuyChance + greenGuyChanceIncrease);
+            }
+            else
+            {
+                // Try spawn car
+                Collider[] hits = Physics.OverlapSphere(spawnPos.position, carRadiuseCheck);
                 bool occupied = false;
                 foreach (var hit in hits)
                 {
@@ -44,22 +58,14 @@ public class CarSpawner : MonoBehaviour
 
                 if (!occupied)
                 {
-                    GameObject car = Instantiate(carPrefabs[Random.Range(0, carPrefabs.Length)], spawnPos.position,
-                   spawnPos.rotation);
+                    GameObject car = Instantiate(
+                        carPrefabs[Random.Range(0, carPrefabs.Length)],
+                        spawnPos.position,
+                        spawnPos.rotation
+                    );
 
-                    float speed = Random.Range(3f, 6f) * (1f / currentDelay);
                     car.GetComponent<CarManager>().Initialized();
                 }
-
-            }
-            else
-            {
-              GameObject guy =   Instantiate(greenGuy, spawnPos.position, spawnPos.rotation);
-
-
-                float difficultyFactor = 1f / currentDelay;
-                guy.GetComponent<GreenGuy>().Initialize(difficultyFactor);
-
             }
 
             currentDelay = Mathf.Max(0.5f , currentDelay *  difficultyMultiplyier);
