@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    public GameObject howToPlayPanel;
+    public GameObject leaderBoard;
     public void StartGame()
     {
         Cursor.visible = true;
@@ -11,14 +11,14 @@ public class MainMenu : MonoBehaviour
         SceneManager.LoadScene("Maha Street");
     }
 
-    public void ShowHowToPlay()
+    public void ShowLeaderBoard()
     {
-        howToPlayPanel.SetActive(true);
+        leaderBoard.SetActive(true);
 
     }
-    public void CloseHowToPlay()
+    public void CloseLeaderBoard()
     {
-        howToPlayPanel.SetActive(false);
+        leaderBoard.SetActive(false);
 
     }
 
