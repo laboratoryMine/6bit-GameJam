@@ -64,6 +64,7 @@ MonoBehaviour:
       - rid: 151917701016584192
       - rid: 151917701016584193
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       - rid: 5001931698697666624
       - rid: 5001931698697666625
       - rid: 5001931698697666626
@@ -79,10 +80,15 @@ MonoBehaviour:
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
       - rid: 2286767997198794828
       - rid: 2286767997198794829
       - rid: 2286767997198794830
       - rid: 2286767997198794831
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     m_RuntimeSettings:
       m_List: []
@@ -214,7 +220,11 @@ MonoBehaviour:
         m_xrMirrorViewPS: {fileID: 4800000, guid: d5a307c014552314b9f560906d708772, type: 3}
         m_xrMotionVector: {fileID: 4800000, guid: f89aac1e4f84468418fe30e611dff395, type: 3}
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     - rid: 5001931698697666624
+=======
+    - rid: 2286767997198794828
+>>>>>>> Stashed changes
 =======
     - rid: 2286767997198794828
 >>>>>>> Stashed changes
@@ -223,7 +233,11 @@ MonoBehaviour:
         m_Shader: {fileID: 4800000, guid: 0849e84e3d62649e8882e9d6f056a017, type: 3}
         m_Version: 0
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     - rid: 5001931698697666625
+=======
+    - rid: 2286767997198794829
+>>>>>>> Stashed changes
 =======
     - rid: 2286767997198794829
 >>>>>>> Stashed changes
@@ -277,7 +291,11 @@ MonoBehaviour:
         smaaSearchTex: {fileID: 2800000, guid: 51eee22c2a633ef4aada830eed57c3fd, type: 3}
         m_TexturesResourcesVersion: 0
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     - rid: 5001931698697666626
+=======
+    - rid: 2286767997198794830
+>>>>>>> Stashed changes
 =======
     - rid: 2286767997198794830
 >>>>>>> Stashed changes
@@ -293,7 +311,11 @@ MonoBehaviour:
         - {fileID: 2800000, guid: 56a77a3e8d64f47b6afe9e3c95cb57d5, type: 3}
         m_Version: 0
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     - rid: 5001931698697666627
+=======
+    - rid: 2286767997198794831
+>>>>>>> Stashed changes
 =======
     - rid: 2286767997198794831
 >>>>>>> Stashed changes
