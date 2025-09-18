@@ -4,8 +4,7 @@ using UnityEngine.EventSystems;
 
 public class ClickManager : MonoBehaviour
 {
-    public int score = 0;
-    public TextMeshProUGUI scoreText;
+    public TextMeshProUGUI scoreText;   // Optional: if you want to show live score separately
     public GameObject popupPrefab;
     public Canvas canvas;
 
@@ -16,16 +15,10 @@ public class ClickManager : MonoBehaviour
         cam = Camera.main;
     }
 
-    void Start()
-    {
-        UpdateScoreUI();
-    }
-
     void Update()
     {
         if (Input.GetMouseButtonDown(0))
         {
-            
             if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
                 return;
 
@@ -36,19 +29,15 @@ public class ClickManager : MonoBehaviour
                 Color color;
 
                 if (!TryGetDeltaForTag(hit.collider.tag, out delta, out color))
-                    return; 
+                    return;
 
-                
-                score += delta;
-                UpdateScoreUI();
+                //  Report score changes to GameManager
+                GameManager.Instance.AddScore(delta);
 
-                
+                // Popup effect
                 string text = (delta >= 0) ? $"+{delta}" : delta.ToString();
                 Vector3 worldPos = GetPopupWorldPos(hit.collider);
                 ShowPopup(text, color, worldPos);
-
-               
-                
             }
         }
     }
@@ -69,12 +58,6 @@ public class ClickManager : MonoBehaviour
     {
         var b = col.bounds;
         return b.center + Vector3.up * b.extents.y * 1.1f;
-    }
-
-    void UpdateScoreUI()
-    {
-        if (scoreText != null)
-            scoreText.text = $"{score}";
     }
 
     void ShowPopup(string text, Color color, Vector3 worldPos)

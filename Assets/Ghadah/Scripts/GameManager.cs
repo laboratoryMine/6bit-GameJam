@@ -2,19 +2,20 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
 
-
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
 
     public TMP_Text timerText;
-    public TMP_Text scoreText;
-    public TMP_Text finalScoreText;
+    public TMP_Text scoreText;       // Live score during game
+    public TMP_Text finalScoreText;  // Final score in end screen
     public GameObject endPanel;
     public GameObject pausePanel;
+    public GameObject fireworks;
+    public Transform fireworkPlace;
 
     private int score = 0;
-    private float timeRemaining = 120f;
+    public float timeRemaining = 120f;
     private bool isGameActive = true;
     private bool isPaused = false;
 
@@ -44,33 +45,56 @@ public class GameManager : MonoBehaviour
             int minutes = Mathf.FloorToInt(timeRemaining / 60);
             int seconds = Mathf.FloorToInt(timeRemaining % 60);
 
-            timerText.text = string.Format("{0:0}:{1:00}", minutes, seconds);
+            if (timerText != null)
+                timerText.text = string.Format("{0:0}:{1:00}", minutes, seconds);
 
             if (timeRemaining <= 0)
             {
+                fireworks.SetActive(true);
                 EndGame();
             }
         }
     }
 
+    // Called from ClickManager when score changes
     public void AddScore(int amount)
     {
         score += amount;
-        scoreText.text = score.ToString();
+
+        if (scoreText != null)
+            scoreText.text = score.ToString();
 
         PlayerPrefs.SetInt("FinalScore", score);
         PlayerPrefs.Save();
-        //SceneManager.LoadScene("EndScreenScene");
     }
 
     void EndGame()
     {
         isGameActive = false;
         endPanel.SetActive(true);
-        Time.timeScale = 0f;
+        Time.timeScale = 0.5f;
 
         if (finalScoreText != null)
             finalScoreText.text = score.ToString();
+
+        SaveScore();
+    }
+
+    void SaveScore()
+    {
+        PlayerPrefs.SetInt("LastScore", score);
+
+        int highScore = PlayerPrefs.GetInt("HighScore", 0);
+        if (score > highScore)
+        {
+            PlayerPrefs.SetInt("HighScore", score);
+        }
+
+        string scores = PlayerPrefs.GetString("Scores", "");
+        scores += score.ToString() + ",";
+        PlayerPrefs.SetString("Scores", scores);
+
+        PlayerPrefs.Save();
     }
 
     void PauseGame()
