@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7693275190493557154}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: glasses01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 5669911166119808464}
   - component: {fileID: 8322954282257540381}
   - component: {fileID: 3688488376824789521}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh48
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 2949320224573971034}
   - component: {fileID: 6827457714128847532}
   - component: {fileID: 125817875299691816}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh26
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -215,7 +215,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6491866493336046862}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel_rf2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -250,7 +250,7 @@ GameObject:
   - component: {fileID: 6759104895559109526}
   - component: {fileID: 7152538268756102435}
   - component: {fileID: 5870374894483063559}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh24
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -342,7 +342,7 @@ GameObject:
   - component: {fileID: 2067986878628376822}
   - component: {fileID: 6064408016903384826}
   - component: {fileID: 6796176800589732376}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: pSphere1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -426,7 +426,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3522535975752293697}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Lingfenfelter3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -458,7 +458,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8843394121495604504}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Disc4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -492,7 +492,7 @@ GameObject:
   - component: {fileID: 3140038633545883671}
   - component: {fileID: 1159277681065565123}
   - component: {fileID: 5309718383880100111}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh28
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -576,7 +576,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5843545620699732018}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -609,7 +609,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1006200818668984332}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: transform1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -642,7 +642,7 @@ GameObject:
   - component: {fileID: 4501690391348116092}
   - component: {fileID: 2870197719575566410}
   - component: {fileID: 6066277738857975508}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -726,7 +726,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7340636253599407915}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel04_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -762,7 +762,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6878280493135637047}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Caliper1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -794,7 +794,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5614505532631015803}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel_rf3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -827,7 +827,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3159177584083998175}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -861,7 +861,7 @@ GameObject:
   - component: {fileID: 4429960972652878265}
   - component: {fileID: 6593190552873207563}
   - component: {fileID: 4637410606857291258}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh21
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -945,7 +945,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 320088764037397155}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: bump_fro01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -977,13 +977,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1101688482827235269}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hp
   m_TagString: Car
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1101688482827235269
 Transform:
   m_ObjectHideFlags: 0
@@ -1010,7 +1010,7 @@ GameObject:
   - component: {fileID: 1380189936021810788}
   - component: {fileID: 5325373144605343734}
   - component: {fileID: 2034397820572719097}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh29
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1096,7 +1096,7 @@ GameObject:
   - component: {fileID: 5037537622388315030}
   - component: {fileID: 3989552466478484073}
   - component: {fileID: 8042747036313910281}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh47
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1187,7 +1187,7 @@ GameObject:
   - component: {fileID: 2428219156590035650}
   - component: {fileID: 1397903014415214468}
   - component: {fileID: 4727457214983686032}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh16
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1280,7 +1280,7 @@ GameObject:
   - component: {fileID: 4961233917420739432}
   - component: {fileID: 8434122352702884052}
   - component: {fileID: 244751720261284795}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1385,7 +1385,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3027824258736918885}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: textured04_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1419,7 +1419,7 @@ GameObject:
   - component: {fileID: 5096771797694069652}
   - component: {fileID: 244275375188616686}
   - component: {fileID: 6566159722184710032}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh49
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1509,7 +1509,7 @@ GameObject:
   - component: {fileID: 8951410100718280870}
   - component: {fileID: 4113124654091040991}
   - component: {fileID: 294198180922252963}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh32
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1599,7 +1599,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5131484515742573779}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel04_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1637,7 +1637,7 @@ GameObject:
   - component: {fileID: 9132612138591379622}
   - component: {fileID: 8004808226898666979}
   - component: {fileID: 8510330736772380728}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh15
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1724,7 +1724,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6546280386591897995}
   - component: {fileID: 5857756746136109288}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Audio Source (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1740,7 +1740,7 @@ Transform:
   m_GameObject: {fileID: 1483622325609315026}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.18, y: 0, z: 0}
+  m_LocalPosition: {x: -0.009, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1852,7 +1852,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3499391329524790822}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group26
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1886,7 +1886,7 @@ GameObject:
   - component: {fileID: 4822795039983627143}
   - component: {fileID: 5594343269625635562}
   - component: {fileID: 5054514665695209524}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1972,7 +1972,7 @@ GameObject:
   - component: {fileID: 3617616354617475161}
   - component: {fileID: 2267890378763142967}
   - component: {fileID: 6067751375911349505}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2058,7 +2058,7 @@ GameObject:
   - component: {fileID: 7597733919945941471}
   - component: {fileID: 338677776384627070}
   - component: {fileID: 5165914598918376517}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Spot Light
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -2177,7 +2177,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7406270736271864199}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel04_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2215,7 +2215,7 @@ GameObject:
   - component: {fileID: 2034713927202389092}
   - component: {fileID: 2090483288562345379}
   - component: {fileID: 2434269295132459095}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh42
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2299,7 +2299,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8235128439990419698}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Caliper3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2333,7 +2333,7 @@ GameObject:
   - component: {fileID: 4227278398934494464}
   - component: {fileID: 3569227069900438341}
   - component: {fileID: 6343664604656449177}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh18
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2417,7 +2417,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1743313143193790851}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: chassis01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2451,7 +2451,7 @@ GameObject:
   - component: {fileID: 283499913370454036}
   - component: {fileID: 3403385527604150936}
   - component: {fileID: 3871831785491317548}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: polySurface2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2535,7 +2535,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8489787596830929112}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group28
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2568,7 +2568,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2240721011750516864}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group15
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2601,7 +2601,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2745742565289559852}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group20
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2633,7 +2633,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4069048016784371115}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: skp87FE1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2669,7 +2669,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7224163739338589872}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: door_rf_ok1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2703,7 +2703,7 @@ GameObject:
   - component: {fileID: 1252049372669698913}
   - component: {fileID: 624516571747786254}
   - component: {fileID: 7847263244337443057}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2788,7 +2788,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3929566963124090471}
   - component: {fileID: 6812418320521729045}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CarVisuales
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -2843,7 +2843,7 @@ GameObject:
   - component: {fileID: 4158710845847501493}
   - component: {fileID: 1622555365791036479}
   - component: {fileID: 6277753525416108369}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh25
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2927,7 +2927,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6913025100547654935}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Lingfenfelter4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2961,7 +2961,7 @@ GameObject:
   - component: {fileID: 8730516752304245011}
   - component: {fileID: 6519214159627194034}
   - component: {fileID: 6766059654255796557}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh40
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3045,7 +3045,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2706357986643230083}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: FINAL_MODEL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3081,7 +3081,7 @@ GameObject:
   - component: {fileID: 4124236633136437304}
   - component: {fileID: 2966037645591971911}
   - component: {fileID: 7416715931497861077}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3169,7 +3169,7 @@ GameObject:
   - component: {fileID: 5684598193013678580}
   - component: {fileID: 212228325608016304}
   - component: {fileID: 7713459285775455438}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3253,7 +3253,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 626850480533354841}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Model
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3287,7 +3287,7 @@ GameObject:
   - component: {fileID: 9173132032541154287}
   - component: {fileID: 8591991439228873065}
   - component: {fileID: 8444447242119491068}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3371,7 +3371,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4850311823360185115}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Lingfenfelter1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3403,7 +3403,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6983268853231706176}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3437,7 +3437,7 @@ GameObject:
   - component: {fileID: 2987582633249713896}
   - component: {fileID: 2413381654650842524}
   - component: {fileID: 6081319888444505082}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh45
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3525,7 +3525,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8619257360980236839}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: bonnet_ok0_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3559,7 +3559,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5082742309327280561}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3591,7 +3591,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4095927431001597493}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3624,7 +3624,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5684718026452862890}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3656,7 +3656,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2796343838125822298}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3690,7 +3690,7 @@ GameObject:
   - component: {fileID: 7762878467376902125}
   - component: {fileID: 1182196916165150644}
   - component: {fileID: 2156125864209913876}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh31
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3778,7 +3778,7 @@ GameObject:
   - component: {fileID: 1467880331751389512}
   - component: {fileID: 1307737263163523120}
   - component: {fileID: 6156779662649126180}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Spot Light (1)
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -3897,7 +3897,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3172157638169068440}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel_rf1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3936,7 +3936,7 @@ GameObject:
   - component: {fileID: 493907258762717149}
   - component: {fileID: 2236690797580038615}
   - component: {fileID: 6709568420097269660}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Car3
   m_TagString: GreenCar
   m_Icon: {fileID: 0}
@@ -3974,9 +3974,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   minSpeed: 2
-  maxSpeed: 5
-  acceleration: 4
-  deceleration: 4
+  maxSpeed: 4
+  acceleration: 3
+  deceleration: 3
   beepClip:
   - {fileID: 8300000, guid: 80aaefe0207973c478db36011791b163, type: 3}
   - {fileID: 8300000, guid: bbe78545da4f09c4baa83a3c65d677de, type: 3}
@@ -3987,7 +3987,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: a43928a20d480f048b6cb89144f857dc, type: 3}
   - {fileID: 8300000, guid: 9be9583aa8b8c8d4d94679af36510708, type: 3}
   - {fileID: 8300000, guid: 0c9cb9dcfbadfc1448130e696493c92a, type: 3}
-  slowSpeedThreshold: 1
+  slowSpeedThreshold: 4
   hornCooldown: 3
   hornRayLength: 4
   stoppingDistance: 4
@@ -4003,8 +4003,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21d9d163e6a0d724690d9422041236a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  popOutMax: 6
-  popOutmin: 9
+  popOutMax: 15
+  popOutmin: 10
   headPositions:
   - {fileID: 1101688482827235269}
   - {fileID: 4874756176051811100}
@@ -4031,8 +4031,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.741086, y: 1.3287898, z: 1.9665649}
-  m_Center: {x: -0.10057054, y: 0.60492593, z: 0.06599803}
+  m_Size: {x: 1.741086, y: 1.4123019, z: 1.966565}
+  m_Center: {x: -0.10057054, y: 0.8240853, z: 0.06599803}
 --- !u!54 &493907258762717149
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -4188,7 +4188,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4641396946697399859}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group30
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4222,7 +4222,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2106456540306607792}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group29
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4263,7 +4263,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6268452111496319793}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group17
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4295,7 +4295,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4054821130686679316}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group23
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4329,7 +4329,7 @@ GameObject:
   - component: {fileID: 4339600118740459458}
   - component: {fileID: 3340461102149525065}
   - component: {fileID: 3223634038835424095}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: polySurface1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4413,7 +4413,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8785934708773814189}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group24
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4445,7 +4445,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8528682132481542079}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group27
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4477,13 +4477,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4874756176051811100}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hp (1)
   m_TagString: Car
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &4874756176051811100
 Transform:
   m_ObjectHideFlags: 0
@@ -4508,7 +4508,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6634120230813152003}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: bump_rea01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4540,7 +4540,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5143845996528218068}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh46
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4578,7 +4578,7 @@ GameObject:
   - component: {fileID: 5131873143062287781}
   - component: {fileID: 7855903077099710166}
   - component: {fileID: 4764649493447716520}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4664,7 +4664,7 @@ GameObject:
   - component: {fileID: 6283199920151028027}
   - component: {fileID: 4834298519187541788}
   - component: {fileID: 9194143633089138166}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh43
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4761,7 +4761,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6272304139711212017}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4795,7 +4795,7 @@ GameObject:
   - component: {fileID: 2886323926877681086}
   - component: {fileID: 7739470709827277458}
   - component: {fileID: 6112009741602956844}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4887,7 +4887,7 @@ GameObject:
   - component: {fileID: 645880415578607471}
   - component: {fileID: 2682042641966830788}
   - component: {fileID: 7289060264998203030}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: polySurface4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4971,7 +4971,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3325403802566276315}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group19
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5003,7 +5003,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2973829784841998231}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group33
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5037,7 +5037,7 @@ GameObject:
   - component: {fileID: 1000223559006474345}
   - component: {fileID: 2943138235052862166}
   - component: {fileID: 1882023561337899599}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh27
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5121,7 +5121,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7430853376690650028}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group18
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5155,7 +5155,7 @@ GameObject:
   - component: {fileID: 2577099080131831078}
   - component: {fileID: 2570253117388375064}
   - component: {fileID: 6527974416759715136}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5241,7 +5241,7 @@ GameObject:
   - component: {fileID: 8849707156626907480}
   - component: {fileID: 3250937645408200332}
   - component: {fileID: 256579303513998180}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5325,7 +5325,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8324428148163876277}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5357,7 +5357,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3715344119254152972}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: door_lf_ok1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5391,7 +5391,7 @@ GameObject:
   - component: {fileID: 3246895338686938714}
   - component: {fileID: 976375298306990727}
   - component: {fileID: 7087983734850022204}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh22
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5475,7 +5475,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6875700354447761457}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Caliper4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5507,7 +5507,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2099318784436421668}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel_rf4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5540,7 +5540,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1214117635584652764}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: boot_ok01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5572,7 +5572,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8395502256350856001}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5607,7 +5607,7 @@ GameObject:
   - component: {fileID: 5405977186025100956}
   - component: {fileID: 7994941308447249869}
   - component: {fileID: 5761012310251069150}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh23
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5693,7 +5693,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8600625242334145160}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group22
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5726,7 +5726,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6672873224969154589}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group32
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5758,7 +5758,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3325650407232877607}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wheel04_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5794,7 +5794,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6975868022646872642}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: detail_g03_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5826,7 +5826,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8831457322135505840}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Disc3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5858,7 +5858,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1584846480398912669}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Disc2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5890,7 +5890,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 245722640425691852}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group16
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5924,7 +5924,7 @@ GameObject:
   - component: {fileID: 9166704238131154000}
   - component: {fileID: 1556073272371877642}
   - component: {fileID: 8593450946037001861}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh41
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6010,7 +6010,7 @@ GameObject:
   - component: {fileID: 6475802027455687716}
   - component: {fileID: 2256313914831476177}
   - component: {fileID: 7374143504244539595}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh19
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6096,7 +6096,7 @@ GameObject:
   - component: {fileID: 8575886196325436671}
   - component: {fileID: 1717170958370744387}
   - component: {fileID: 7583013798583662990}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh44
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6183,7 +6183,7 @@ GameObject:
   - component: {fileID: 1307108184914945257}
   - component: {fileID: 3751061971964078476}
   - component: {fileID: 4216556275844004377}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh34
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6269,7 +6269,7 @@ GameObject:
   - component: {fileID: 5232980914660198292}
   - component: {fileID: 8755111821298640514}
   - component: {fileID: 1947410904720597794}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6353,7 +6353,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5736367271754137998}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6385,7 +6385,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7172623222569743464}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: tail_lig01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6417,7 +6417,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6907494007980368074}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group25
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6451,7 +6451,7 @@ GameObject:
   - component: {fileID: 8864928790103905243}
   - component: {fileID: 893158007862956565}
   - component: {fileID: 5668589525943712572}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh39
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6541,7 +6541,7 @@ GameObject:
   - component: {fileID: 2622085934928610395}
   - component: {fileID: 6646619886290601171}
   - component: {fileID: 9206763970491582447}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6625,7 +6625,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3128577909409315677}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group21
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6660,7 +6660,7 @@ GameObject:
   - component: {fileID: 5488117658464755949}
   - component: {fileID: 7710399401075583726}
   - component: {fileID: 5048727487914553026}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh35
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6746,7 +6746,7 @@ GameObject:
   - component: {fileID: 8064495500421232967}
   - component: {fileID: 6805505042632536246}
   - component: {fileID: 6234738696995995186}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh17
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6830,7 +6830,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1082583626575423070}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Lingfenfelter2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6864,7 +6864,7 @@ GameObject:
   - component: {fileID: 2197765365317175855}
   - component: {fileID: 2275324318252229667}
   - component: {fileID: 5792282971063367184}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6948,7 +6948,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8768809730539191983}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6982,7 +6982,7 @@ GameObject:
   - component: {fileID: 9068296484741666312}
   - component: {fileID: 1990813304664027977}
   - component: {fileID: 1793329685576527768}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: polySurface3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7070,7 +7070,7 @@ GameObject:
   - component: {fileID: 7116928562405142396}
   - component: {fileID: 44125713253610226}
   - component: {fileID: 1960795675845591409}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh30
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7154,7 +7154,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4076073770021396325}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Caliper2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7188,7 +7188,7 @@ GameObject:
   - component: {fileID: 6072270240462005396}
   - component: {fileID: 360713130239700588}
   - component: {fileID: 1449511299880926313}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh33
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7275,7 +7275,7 @@ GameObject:
   - component: {fileID: 5677014308827197508}
   - component: {fileID: 8189885517329226123}
   - component: {fileID: 2904627104625999950}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mesh20
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7359,7 +7359,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1851819316226393670}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7391,7 +7391,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1261159790812262051}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: windscre01_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7423,7 +7423,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8112793616824671649}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Brembo_Disc1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7457,7 +7457,7 @@ GameObject:
   - component: {fileID: 7143290859892822658}
   - component: {fileID: 2802955525770796358}
   - component: {fileID: 7060003369883851453}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: pSphere2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7541,7 +7541,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2979477958023303586}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Group7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7636,6 +7636,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 8f0a2ba876d493147804d28365f56d55, type: 3}
       propertyPath: m_Name
       value: Taxi
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8f0a2ba876d493147804d28365f56d55, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8f0a2ba876d493147804d28365f56d55, type: 3}
       propertyPath: m_IsActive

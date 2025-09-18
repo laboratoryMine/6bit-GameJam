@@ -2453,6 +2453,7 @@ GameObject:
   - component: {fileID: 3157029335576634611}
   - component: {fileID: 1829519117250409912}
   - component: {fileID: 7290056767385037255}
+  - component: {fileID: 3710804039475156836}
   m_Layer: 0
   m_Name: Character
   m_TagString: CarWithHead
@@ -2609,6 +2610,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20879a1e94206b846b34f10e4e7ca9ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!65 &3710804039475156836
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6560676734783169408}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.62, y: 3.1003501, z: 1}
+  m_Center: {x: -0.0000015429304, y: 1.0501745, z: -0.00000007781263}
 --- !u!1 &6724310278169806799
 GameObject:
   m_ObjectHideFlags: 0

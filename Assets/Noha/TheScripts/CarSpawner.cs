@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class CarSpawner : MonoBehaviour
 {
+    public LayerMask carLayer;
 
     public GameObject[] carPrefabs;
 
@@ -48,12 +49,21 @@ public class CarSpawner : MonoBehaviour
             else
             {
                 // Try spawn car
-                Collider[] hits = Physics.OverlapSphere(spawnPos.position, carRadiuseCheck);
+                Collider[] hits = Physics.OverlapSphere(spawnPos.position, carRadiuseCheck , carLayer);
                 bool occupied = false;
                 foreach (var hit in hits)
                 {
                     if (hit.CompareTag("Car"))
-                        occupied = true;
+                    {
+
+                        float zDiff = Mathf.Abs(hit.transform.position.z - spawnPos.position.z);
+                        if (zDiff < carRadiuseCheck)
+                        {
+                            occupied = true;
+                            break;
+                        }
+                    }
+                       
                 }
 
                 if (!occupied)
