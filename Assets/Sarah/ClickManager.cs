@@ -4,14 +4,16 @@ using UnityEngine.EventSystems;
 
 public class ClickManager : MonoBehaviour
 {
-    public TextMeshProUGUI scoreText;   // Optional: if you want to show live score separately
+    public TextMeshProUGUI scoreText;
     public GameObject popupPrefab;
     public Canvas canvas;
 
     private Camera cam;
 
-
     AudioSource nazzelRask;
+
+    public AudioClip carWithHeadClip;
+
     void Awake()
     {
         nazzelRask = GetComponent<AudioSource>();
@@ -34,17 +36,20 @@ public class ClickManager : MonoBehaviour
                 if (!TryGetDeltaForTag(hit.collider.tag, out delta, out color))
                     return;
 
-                //  Report score changes to GameManager
                 GameManager.Instance.AddScore(delta);
 
-                // Popup effect
                 string text = (delta >= 0) ? $"+{delta}" : delta.ToString();
                 Vector3 worldPos = GetPopupWorldPos(hit.collider);
                 ShowPopup(text, color, worldPos);
 
-                if (hit.collider.CompareTag("CarWithHead") || hit.collider.CompareTag("GreenGuy")){
+                if (hit.collider.CompareTag("CarWithHead"))
+                {
+                    nazzelRask.PlayOneShot(carWithHeadClip);
 
-                    // sound نوزززل راااسك !!!! 
+                    Destroy(hit.collider.gameObject);
+                }
+                else if (hit.collider.CompareTag("GreenGuy"))
+                {
                     Destroy(hit.collider.gameObject);
                 }
             }
@@ -55,11 +60,30 @@ public class ClickManager : MonoBehaviour
     {
         switch (tag)
         {
-            case "CarWithHead": delta = 5; color = Color.white; return true;
-            case "GreenGuy": delta = 10; color = Color.white; return true;
-            case "CarNoHead": delta = -5; color = Color.red; return true;
-            case "GreenCar": delta = -10; color = Color.red; return true;
-            default: delta = 0; color = Color.white; return false;
+            case "CarWithHead": 
+                delta = 5; 
+                color = Color.white; 
+                return true;
+
+            case "GreenGuy": 
+                delta = 10; 
+                color = Color.white; 
+                return true;
+
+            case "CarNoHead": 
+                delta = -5; 
+                color = Color.red; 
+                return true;
+
+            case "GreenCar": 
+                delta = -10; 
+                color = Color.red; 
+                return true;
+
+            default: 
+                delta = 0; 
+                color = Color.white; 
+                return false;
         }
     }
 
