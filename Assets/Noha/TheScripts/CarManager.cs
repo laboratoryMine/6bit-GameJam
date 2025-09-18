@@ -108,7 +108,7 @@ public class CarManager : MonoBehaviour
             if(Physics.Raycast(transform.position,transform.forward, out RaycastHit 
                 hit, hornRayLength))
             {
-                if (hit.collider.CompareTag("Car"))
+                if (hit.collider.CompareTag("Car")|| hit.collider.CompareTag("GreenCar"))
                 {
                 return  hit.distance <= stoppingDistance; 
                 }

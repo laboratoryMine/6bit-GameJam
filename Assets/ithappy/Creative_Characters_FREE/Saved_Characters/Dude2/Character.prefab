@@ -2159,7 +2159,7 @@ GameObject:
   - component: {fileID: -4919455187983807719}
   m_Layer: 0
   m_Name: Character
-  m_TagString: Untagged
+  m_TagString: CarWithHead
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
