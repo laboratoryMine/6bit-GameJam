@@ -10,8 +10,11 @@ public class ClickManager : MonoBehaviour
 
     private Camera cam;
 
+
+    AudioSource nazzelRask;
     void Awake()
     {
+        nazzelRask = GetComponent<AudioSource>();
         cam = Camera.main;
     }
 
@@ -23,7 +26,7 @@ public class ClickManager : MonoBehaviour
                 return;
 
             Ray ray = cam.ScreenPointToRay(Input.mousePosition);
-            if (Physics.Raycast(ray, out RaycastHit hit, 1000f))
+            if (Physics.Raycast(ray, out RaycastHit hit, 50000f))
             {
                 int delta;
                 Color color;
@@ -38,6 +41,12 @@ public class ClickManager : MonoBehaviour
                 string text = (delta >= 0) ? $"+{delta}" : delta.ToString();
                 Vector3 worldPos = GetPopupWorldPos(hit.collider);
                 ShowPopup(text, color, worldPos);
+
+                if (hit.collider.CompareTag("CarWithHead") || hit.collider.CompareTag("GreenGuy")){
+
+                    // sound نوزززل راااسك !!!! 
+                    Destroy(hit.collider.gameObject);
+                }
             }
         }
     }

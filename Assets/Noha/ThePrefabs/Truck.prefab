@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6209421102451398971}
   - component: {fileID: 4198384256648482739}
   - component: {fileID: 8999579244228216002}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Spot Light
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -130,7 +130,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1768073505091624099}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hp
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -164,7 +164,7 @@ GameObject:
   - component: {fileID: 7291303411156202139}
   - component: {fileID: 3662822906152673260}
   - component: {fileID: 5665490722295784809}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -271,7 +271,7 @@ GameObject:
   - component: {fileID: 4094150772845239843}
   - component: {fileID: 3865895350717767076}
   - component: {fileID: 9006625449028524634}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Spot Light (1)
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -396,7 +396,7 @@ GameObject:
   - component: {fileID: 2078791423267556736}
   - component: {fileID: 4184447661994627816}
   - component: {fileID: 3181330778596311733}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Truck
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -413,7 +413,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: -0.014, z: 0}
-  m_LocalScale: {x: 0.53, y: 0.53, z: 0.53}
+  m_LocalScale: {x: 0.6091883, y: 0.6091883, z: 0.6091883}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3354465910072249910}
@@ -433,9 +433,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   minSpeed: 2
-  maxSpeed: 5
-  acceleration: 4
-  deceleration: 4
+  maxSpeed: 4
+  acceleration: 3
+  deceleration: 3
   beepClip:
   - {fileID: 8300000, guid: 80aaefe0207973c478db36011791b163, type: 3}
   - {fileID: 8300000, guid: bbe78545da4f09c4baa83a3c65d677de, type: 3}
@@ -446,7 +446,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: a43928a20d480f048b6cb89144f857dc, type: 3}
   - {fileID: 8300000, guid: 9be9583aa8b8c8d4d94679af36510708, type: 3}
   - {fileID: 8300000, guid: 0c9cb9dcfbadfc1448130e696493c92a, type: 3}
-  slowSpeedThreshold: 1
+  slowSpeedThreshold: 4
   hornCooldown: 3
   hornRayLength: 4
   stoppingDistance: 4
@@ -462,8 +462,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21d9d163e6a0d724690d9422041236a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  popOutMax: 6
-  popOutmin: 9
+  popOutMax: 15
+  popOutmin: 10
   headPositions:
   - {fileID: 1768073505091624099}
   - {fileID: 5316253230012894394}
@@ -490,8 +490,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.2904054, y: 1.77537, z: 2.8571606}
-  m_Center: {x: -0.094359964, y: 0.87283427, z: 0.14797208}
+  m_Size: {x: 0.57181597, y: 0.90997404, z: 2.205311}
+  m_Center: {x: 0.020794882, y: 0.45615467, z: -0.03623429}
 --- !u!54 &2078791423267556736
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -648,7 +648,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7454690428359401318}
   - component: {fileID: 3903734435521026864}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Audio Source
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -777,7 +777,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3354465910072249910}
   - component: {fileID: 8331034810345827808}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CarVisuales
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -832,7 +832,7 @@ GameObject:
   - component: {fileID: 263277168811083785}
   - component: {fileID: 4193145014346017884}
   - component: {fileID: 2782318901480925270}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Pickup_1
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -916,7 +916,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5316253230012894394}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hp (1)
   m_TagString: Car
   m_Icon: {fileID: 0}

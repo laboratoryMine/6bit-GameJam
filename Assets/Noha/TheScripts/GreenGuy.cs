@@ -15,11 +15,13 @@ public class GreenGuy : MonoBehaviour
     float lastTargetTime;
 
 
+    Animator anim;
     Rigidbody rb;
 
     Vector3 startPos;
     private void Awake()
     {
+        anim = GetComponentInChildren<Animator>();
         rb = GetComponent<Rigidbody>();
         rb.freezeRotation = true;
         rb.interpolation = RigidbodyInterpolation.Interpolate;

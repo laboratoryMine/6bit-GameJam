@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3170973717237836539}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hp (1)
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -40,7 +40,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6459546323205968442}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: hp
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -73,7 +73,7 @@ GameObject:
   - component: {fileID: 5810094654997855263}
   - component: {fileID: 2313368462820149549}
   - component: {fileID: 7553405283940726039}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Spot Light
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -193,7 +193,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1022496628777713641}
   - component: {fileID: 8828822050405915762}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Audio Source (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -324,13 +324,13 @@ GameObject:
   - component: {fileID: 433639979973472466}
   - component: {fileID: 319014260013403869}
   - component: {fileID: 6669354767230704368}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &8343524749942767137
 Transform:
   m_ObjectHideFlags: 0
@@ -432,7 +432,7 @@ GameObject:
   - component: {fileID: 786536948575389279}
   - component: {fileID: 2629383033508460438}
   - component: {fileID: 4773403014583980646}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Car_1_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -533,7 +533,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2339935068747826491}
   - component: {fileID: 6204837836366693301}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CarVisuales
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -587,7 +587,7 @@ GameObject:
   - component: {fileID: 6639250726748552450}
   - component: {fileID: 4944700937367991279}
   - component: {fileID: 3054404286274073888}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Spot Light (1)
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -712,7 +712,7 @@ GameObject:
   - component: {fileID: 5102738934579499881}
   - component: {fileID: 4595341999179261347}
   - component: {fileID: 4071685449220744693}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Car
   m_TagString: Car
   m_Icon: {fileID: 0}
@@ -729,7 +729,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.56, y: 0.56, z: 0.56}
+  m_LocalScale: {x: 0.79, y: 0.79, z: 0.79}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1022496628777713641}
@@ -750,9 +750,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   minSpeed: 2
-  maxSpeed: 5
-  acceleration: 4
-  deceleration: 4
+  maxSpeed: 4
+  acceleration: 3
+  deceleration: 3
   beepClip:
   - {fileID: 8300000, guid: 80aaefe0207973c478db36011791b163, type: 3}
   - {fileID: 8300000, guid: bbe78545da4f09c4baa83a3c65d677de, type: 3}
@@ -763,7 +763,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: a43928a20d480f048b6cb89144f857dc, type: 3}
   - {fileID: 8300000, guid: 9be9583aa8b8c8d4d94679af36510708, type: 3}
   - {fileID: 8300000, guid: 0c9cb9dcfbadfc1448130e696493c92a, type: 3}
-  slowSpeedThreshold: 1
+  slowSpeedThreshold: 4
   hornCooldown: 3
   hornRayLength: 4
   stoppingDistance: 4
@@ -779,8 +779,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21d9d163e6a0d724690d9422041236a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  popOutMax: 6
-  popOutmin: 9
+  popOutMax: 15
+  popOutmin: 10
   headPositions:
   - {fileID: 6459546323205968442}
   - {fileID: 3170973717237836539}
@@ -807,8 +807,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.2904054, y: 1.8679432, z: 2.560114}
-  m_Center: {x: -0.094359964, y: 0.82654804, z: -0.0005514561}
+  m_Size: {x: 0.900175, y: 0.87221307, z: 2.560114}
+  m_Center: {x: -0.0038777725, y: 0.32868284, z: -0.0005513807}
 --- !u!54 &5102738934579499881
 Rigidbody:
   m_ObjectHideFlags: 0
