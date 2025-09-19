@@ -1670,13 +1670,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 73f560a46335f9240b5c0080820ddeef, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.4
+  m_Volume: 0.726
   m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 20
+  Priority: 12
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -4245,7 +4245,7 @@ PrefabInstance:
       objectReference: {fileID: 354087207}
     - target: {fileID: 8743837349137370112, guid: f70704d9fdae55f409888cf20ca397a1, type: 3}
       propertyPath: timeRemaining
-      value: 90
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 8743837349137370112, guid: f70704d9fdae55f409888cf20ca397a1, type: 3}
       propertyPath: finalScoreText
@@ -8791,7 +8791,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21.311
+      value: 15.2
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -8829,9 +8829,45 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6722085885383957590, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5076484507258936684, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5076484507258936684, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_Intensity
+      value: 105.37
+      objectReference: {fileID: 0}
+    - target: {fileID: -2601552257854514524, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_Range
+      value: 4.306437
+      objectReference: {fileID: 0}
+    - target: {fileID: -2601552257854514524, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2601552257854514524, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_Intensity
+      value: 21
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
       propertyPath: m_Name
       value: ImageToStl.com_untitled5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3947364346120184010, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 3947364346120184010, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 3947364346120184010, guid: 90b7ea5dd914ac84a8c03e322d5ee1c8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.91
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
